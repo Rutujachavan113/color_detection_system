@@ -14,10 +14,10 @@ and finds the closest matching thread from inventory with availability status.
 ## 🧩 Source Code
 
 ### Frontend (React + Camera)
-👉 https://github.com/YOUR_USERNAME/color-frontend
+👉 https://github.com/Rutujachavan113/smart-color-frontend
 
 ### Backend (Spring Boot + MySQL)
-👉 https://github.com/YOUR_USERNAME/color_backend
+👉 https://github.com/Rutujachavan113/smart-color-backend
 
 ---
 

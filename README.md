@@ -63,4 +63,4 @@ MySQL Database (Thread Inventory)
 ---
 
 ## 👨‍💻 Developed By
-**Your Name**
+Rutuja Chavan
